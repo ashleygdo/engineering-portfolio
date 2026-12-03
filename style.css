@@ -3471,3 +3471,1796 @@ section.projects .project-grid {
 .prism-mission {
     margin-bottom: 55px;
 }
+
+
+/* =========================================
+   BLUE ORIGIN — ENGINEERING HIGHLIGHTS
+   ========================================= */
+
+.blue-origin-page .blue-engineering-highlights {
+    margin: 45px 0;
+    padding-top: 30px;
+    border-top: 1px solid rgba(127, 127, 127, 0.35);
+}
+
+.blue-origin-page .blue-section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.75;
+    margin-bottom: 12px;
+}
+
+.blue-origin-page .blue-engineering-highlights h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.blue-origin-page .blue-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.blue-origin-page .blue-metric-card {
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.35);
+    border-radius: 12px;
+    padding: 28px 20px;
+    text-align: center;
+    transition: transform 0.25s ease,
+                background 0.25s ease;
+}
+
+.blue-origin-page .blue-metric-card:hover {
+    transform: translateY(-4px);
+    background: rgba(127, 127, 127, 0.17);
+}
+
+.blue-origin-page .blue-metric-value {
+    display: block;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin-bottom: 12px;
+}
+
+.blue-origin-page .blue-metric-card h3 {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.blue-origin-page .blue-metric-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    opacity: 0.85;
+    margin: 0;
+}
+
+.blue-origin-page .blue-metrics-note {
+    font-size: 12px;
+    line-height: 1.7;
+    opacity: 0.7;
+    margin-top: 18px;
+}
+
+
+/* BLUE ORIGIN — RESPONSIVE METRIC CARDS */
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blue-origin-page .blue-metric-value {
+        font-size: 36px;
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — TECHNICAL DEVELOPMENT
+   ========================================= */
+
+.blue-origin-page .blue-technical-development {
+    margin: 50px 0;
+    padding-top: 30px;
+    border-top: 1px solid rgba(127, 127, 127, 0.35);
+}
+
+.blue-origin-page .blue-technical-development > h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.blue-origin-page .blue-technical-intro {
+    font-size: 15px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin-bottom: 28px;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — REUSABLE ACCORDIONS
+   ========================================= */
+
+.blue-origin-page .blue-accordion {
+    border: 1px solid rgba(127, 127, 127, 0.40);
+    background: rgba(127, 127, 127, 0.06);
+    border-radius: 12px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.blue-origin-page .blue-accordion summary {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    cursor: pointer;
+    list-style: none;
+    transition: background 0.25s ease;
+}
+
+.blue-origin-page .blue-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.blue-origin-page .blue-accordion summary::marker {
+    content: "";
+}
+
+.blue-origin-page .blue-accordion summary:hover {
+    background: rgba(127, 127, 127, 0.12);
+}
+
+.blue-origin-page .blue-accordion summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -4px;
+}
+
+.blue-origin-page .blue-accordion-number {
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    opacity: 0.55;
+    flex-shrink: 0;
+}
+
+.blue-origin-page .blue-accordion-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+.blue-origin-page .blue-accordion-heading h3 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 5px;
+}
+
+.blue-origin-page .blue-accordion-heading p {
+    font-size: 12px;
+    line-height: 1.5;
+    opacity: 0.7;
+    margin: 0;
+}
+
+.blue-origin-page .blue-accordion-chevron {
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.25s ease;
+    opacity: 0.7;
+    flex-shrink: 0;
+    margin-right: 5px;
+}
+
+.blue-origin-page .blue-accordion[open]
+.blue-accordion-chevron {
+    transform: rotate(225deg);
+}
+
+.blue-origin-page .blue-accordion-content {
+    border-top: 1px solid rgba(127, 127, 127, 0.30);
+    padding: 30px;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — INDIVIDUAL CONTRIBUTIONS
+   ========================================= */
+
+.blue-origin-page .blue-role-intro {
+    margin-bottom: 28px;
+}
+
+.blue-origin-page .blue-role-intro h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.blue-origin-page .blue-role-intro p:not(.blue-section-label) {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.blue-origin-page .blue-contributions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.blue-origin-page .blue-contribution-card {
+    padding: 23px;
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.25);
+    border-radius: 9px;
+    transition: transform 0.25s ease,
+                background 0.25s ease;
+}
+
+.blue-origin-page .blue-contribution-card:hover {
+    transform: translateY(-3px);
+    background: rgba(127, 127, 127, 0.17);
+}
+
+.blue-origin-page .blue-contribution-category {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    opacity: 0.65;
+    margin-bottom: 12px;
+}
+
+.blue-origin-page .blue-contribution-card h4 {
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.blue-origin-page .blue-contribution-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin: 0;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — RESPONSIVE ACCORDIONS
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-contributions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blue-origin-page .blue-accordion summary {
+        padding: 18px;
+        gap: 13px;
+    }
+
+    .blue-origin-page .blue-accordion-content {
+        padding: 20px;
+    }
+
+    .blue-origin-page .blue-accordion-heading h3 {
+        font-size: 16px;
+    }
+
+    .blue-origin-page .blue-accordion-number {
+        font-size: 23px;
+    }
+
+    .blue-origin-page .blue-contribution-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — ENGINEERING PARAMETERS
+   ========================================= */
+
+.blue-origin-page .blue-parameter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin: 28px 0;
+}
+
+.blue-origin-page .blue-parameter-card {
+    padding: 22px 12px;
+    text-align: center;
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 9px;
+}
+
+.blue-origin-page .blue-parameter-card span {
+    display: block;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.blue-origin-page .blue-parameter-card h4 {
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0.75;
+    margin: 4px 0 12px;
+}
+
+.blue-origin-page .blue-parameter-card p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — TECHNICAL CONTENT
+   ========================================= */
+
+.blue-origin-page .blue-content-heading {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 32px 0 15px;
+}
+
+.blue-origin-page .blue-content-description {
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — ENGINEERING TABLES
+   ========================================= */
+
+.blue-origin-page .blue-table-wrapper {
+    overflow-x: auto;
+    border: 1px solid rgba(127, 127, 127, 0.35);
+    border-radius: 9px;
+    margin: 20px 0 30px;
+}
+
+.blue-origin-page .blue-engineering-table {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.blue-origin-page .blue-engineering-table th {
+    background: rgba(127, 127, 127, 0.18);
+    font-weight: 600;
+    text-align: left;
+    padding: 16px;
+}
+
+.blue-origin-page .blue-engineering-table td {
+    padding: 16px;
+    border-top: 1px solid rgba(127, 127, 127, 0.25);
+    vertical-align: top;
+}
+
+.blue-origin-page .blue-engineering-table tbody tr:hover {
+    background: rgba(127, 127, 127, 0.08);
+}
+
+.blue-origin-page .blue-engineering-table td:first-child {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — PERSONAL CONTRIBUTIONS
+   ========================================= */
+
+.blue-origin-page .blue-personal-contribution {
+    margin-top: 30px;
+    padding: 24px;
+    border-left: 3px solid currentColor;
+    background: rgba(127, 127, 127, 0.10);
+    border-radius: 0 9px 9px 0;
+}
+
+.blue-origin-page .blue-personal-contribution h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.blue-origin-page .blue-personal-contribution p:not(.blue-section-label) {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+
+/* BLUE ORIGIN — RESPONSIVE PARAMETERS */
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-parameter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .blue-origin-page .blue-parameter-card span {
+        font-size: 25px;
+    }
+
+    .blue-origin-page .blue-personal-contribution {
+        padding: 18px;
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — ANALYTICAL CALCULATIONS
+   ========================================= */
+
+.blue-origin-page .blue-calculation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 25px 0;
+}
+
+.blue-origin-page .blue-calculation-card {
+    padding: 24px 18px;
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.25s ease,
+                background 0.25s ease;
+}
+
+.blue-origin-page .blue-calculation-card:hover {
+    transform: translateY(-3px);
+    background: rgba(127, 127, 127, 0.17);
+}
+
+.blue-origin-page .blue-calculation-card h4 {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.blue-origin-page .blue-equation {
+    font-family: "Cambria Math",
+                 "Times New Roman", serif;
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    margin: 15px 0;
+}
+
+.blue-origin-page .blue-equation-substitution {
+    font-family: "Cambria Math",
+                 "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+    opacity: 0.75;
+    margin: 12px 0;
+}
+
+.blue-origin-page .blue-equation-result {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 20px 0;
+    padding: 15px 0;
+    border-top: 1px solid rgba(127, 127, 127, 0.30);
+    border-bottom: 1px solid rgba(127, 127, 127, 0.30);
+}
+
+.blue-origin-page .blue-equation-result span {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.blue-origin-page .blue-calculation-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin: 0;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — EQUATION PANEL
+   ========================================= */
+
+.blue-origin-page .blue-equation-panel {
+    padding: 28px;
+    margin: 25px 0;
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.blue-origin-page .blue-equation-panel h4 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.blue-origin-page .blue-equation-panel p {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: 0.85;
+    max-width: 650px;
+    margin: 15px auto 0;
+}
+
+
+/* BLUE ORIGIN — RESPONSIVE CALCULATIONS */
+
+@media (max-width: 850px) {
+
+    .blue-origin-page .blue-calculation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blue-origin-page .blue-calculation-card {
+        padding: 25px;
+    }
+
+    .blue-origin-page .blue-equation {
+        font-size: 21px;
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — ACTUATOR TRADE STUDY
+   ========================================= */
+
+.blue-origin-page .blue-selected-concept {
+    border: 1.5px solid #8193a7;
+}
+
+.blue-origin-page .blue-selection-label {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    background: rgba(129, 147, 167, 0.22);
+    border: 1px solid rgba(129, 147, 167, 0.55);
+    border-radius: 5px;
+    padding: 6px 10px;
+    margin-bottom: 15px;
+}
+
+.blue-origin-page .blue-trade-subheading {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 20px 0 8px;
+}
+
+.blue-origin-page .blue-trade-list {
+    padding-left: 18px;
+    margin: 8px 0 15px;
+    font-size: 13px;
+    line-height: 1.9;
+    opacity: 0.85;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — COMPARISON CHARTS
+   ========================================= */
+
+.blue-origin-page .blue-chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 0;
+    font-size: 12px;
+}
+
+.blue-origin-page .blue-chart-legend span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.blue-origin-page .blue-chart-legend i {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border-radius: 3px;
+}
+
+.blue-origin-page .blue-legend-solenoid {
+    background: #96999e;
+}
+
+.blue-origin-page .blue-legend-linear {
+    background: #7188a2;
+}
+
+.blue-origin-page .blue-trade-chart {
+    background: rgba(127, 127, 127, 0.08);
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 12px;
+    padding: 28px;
+    margin: 20px 0;
+}
+
+.blue-origin-page .blue-chart-metric {
+    padding: 22px 0;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+}
+
+.blue-origin-page .blue-chart-metric:first-child {
+    padding-top: 0;
+}
+
+.blue-origin-page .blue-chart-metric:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.blue-origin-page .blue-chart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.blue-origin-page .blue-chart-heading h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.blue-origin-page .blue-chart-change {
+    font-size: 12px;
+    font-weight: 600;
+    opacity: 0.8;
+}
+
+.blue-origin-page .blue-chart-row {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr) 100px;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.blue-origin-page .blue-chart-row > span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.blue-origin-page .blue-chart-row strong {
+    font-size: 13px;
+    font-weight: 600;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.blue-origin-page .blue-chart-track {
+    height: 22px;
+    background: rgba(127, 127, 127, 0.12);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.blue-origin-page .blue-chart-bar {
+    height: 100%;
+    border-radius: 4px;
+    transition: opacity 0.25s ease;
+}
+
+.blue-origin-page .blue-chart-bar:hover {
+    opacity: 0.75;
+}
+
+.blue-origin-page .blue-bar-solenoid {
+    background: #96999e;
+}
+
+.blue-origin-page .blue-bar-linear {
+    background: #7188a2;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — DESIGN SELECTION PANEL
+   ========================================= */
+
+.blue-origin-page .blue-decision-panel {
+    background: rgba(113, 136, 162, 0.12);
+    border: 1px solid rgba(113, 136, 162, 0.45);
+    border-radius: 12px;
+    padding: 28px;
+    margin: 25px 0;
+}
+
+.blue-origin-page .blue-decision-panel h3 {
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.blue-origin-page .blue-decision-panel > p:not(.blue-section-label) {
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.blue-origin-page .blue-decision-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.blue-origin-page .blue-decision-grid > div {
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.25);
+    border-radius: 8px;
+    padding: 18px 10px;
+    text-align: center;
+}
+
+.blue-origin-page .blue-decision-grid span {
+    display: block;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.blue-origin-page .blue-decision-grid p {
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 8px 0 0;
+    opacity: 0.8;
+}
+
+
+/* BLUE ORIGIN — RESPONSIVE TRADE STUDY */
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-trade-chart {
+        padding: 18px;
+    }
+
+    .blue-origin-page .blue-chart-row {
+        grid-template-columns: 15px minmax(0, 1fr) 78px;
+        gap: 8px;
+    }
+
+    .blue-origin-page .blue-chart-row strong {
+        font-size: 11px;
+    }
+
+    .blue-origin-page .blue-chart-track {
+        height: 18px;
+    }
+
+    .blue-origin-page .blue-decision-panel {
+        padding: 20px;
+    }
+
+    .blue-origin-page .blue-decision-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — MECHANICAL DESIGN & CAD
+   ========================================= */
+
+.blue-origin-page .blue-cad-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.blue-origin-page .blue-cad-card {
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 0;
+}
+
+.blue-origin-page .blue-cad-card.blue-selected-concept {
+    border-color: #8193a7;
+}
+
+.blue-origin-page .blue-cad-image-wrapper {
+    background: #ffffff;
+    padding: 20px;
+    height: 300px;
+}
+
+.blue-origin-page .blue-cad-image-wrapper a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.blue-origin-page .blue-cad-image-wrapper img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.blue-origin-page .blue-cad-image-wrapper img:hover {
+    transform: scale(1.035);
+}
+
+.blue-origin-page .blue-cad-card figcaption {
+    padding: 24px;
+    text-align: left;
+}
+
+.blue-origin-page .blue-cad-card h4 {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+.blue-origin-page .blue-cad-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin-bottom: 15px;
+}
+
+.blue-origin-page .blue-cad-credit {
+    display: block;
+    font-size: 10px;
+    line-height: 1.7;
+    opacity: 0.65;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — FINAL MECHANICAL ASSEMBLY
+   ========================================= */
+
+.blue-origin-page .blue-final-design {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr)
+                           minmax(0, 1.1fr);
+    align-items: center;
+    gap: 30px;
+    padding: 28px;
+    background: rgba(127, 127, 127, 0.08);
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.blue-origin-page .blue-final-render {
+    margin: 0;
+}
+
+.blue-origin-page .blue-final-render a {
+    display: block;
+    background: #ffffff;
+    border-radius: 9px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.blue-origin-page .blue-final-render img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.blue-origin-page .blue-final-render img:hover {
+    transform: scale(1.035);
+}
+
+.blue-origin-page .blue-final-render figcaption {
+    font-size: 11px;
+    text-align: center;
+    opacity: 0.7;
+    margin-top: 12px;
+}
+
+.blue-origin-page .blue-final-design-description h3 {
+    font-size: 23px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.blue-origin-page .blue-final-design-description p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.blue-origin-page .blue-design-feature {
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+}
+
+.blue-origin-page .blue-design-feature h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.blue-origin-page .blue-design-feature p {
+    margin: 0;
+    opacity: 0.85;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — WIDE TECHNICAL FIGURES
+   ========================================= */
+
+.blue-origin-page .blue-cad-wide {
+    margin: 25px 0;
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 12px;
+    overflow: hidden;
+    background: rgba(127, 127, 127, 0.10);
+}
+
+.blue-origin-page .blue-cad-wide a {
+    display: block;
+    background: #ffffff;
+    padding: 25px;
+    overflow: hidden;
+}
+
+.blue-origin-page .blue-cad-wide img {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.blue-origin-page .blue-cad-wide img:hover {
+    transform: scale(1.025);
+}
+
+.blue-origin-page .blue-cad-wide figcaption {
+    padding: 24px;
+    text-align: left;
+}
+
+.blue-origin-page .blue-cad-wide h4 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.blue-origin-page .blue-cad-wide p {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin: 0;
+}
+
+
+/* BLUE ORIGIN — RESPONSIVE CAD GALLERY */
+
+@media (max-width: 850px) {
+
+    .blue-origin-page .blue-final-design {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 24px;
+    }
+
+    .blue-origin-page .blue-final-render img {
+        max-height: 380px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-cad-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blue-origin-page .blue-cad-image-wrapper {
+        height: 260px;
+        padding: 15px;
+    }
+
+    .blue-origin-page .blue-cad-card figcaption {
+        padding: 20px;
+    }
+
+    .blue-origin-page .blue-cad-wide a {
+        padding: 15px;
+    }
+
+    .blue-origin-page .blue-cad-wide figcaption {
+        padding: 20px;
+    }
+
+}
+
+/* BLUE ORIGIN — TEMPORARY IMAGE PLACEHOLDERS */
+
+.blue-origin-page .blue-cad-image-wrapper,
+.blue-origin-page .blue-final-render a,
+.blue-origin-page .blue-cad-wide a {
+    min-height: 220px;
+}
+
+.blue-origin-page .blue-cad-card img,
+.blue-origin-page .blue-final-render img,
+.blue-origin-page .blue-cad-wide img {
+    color: #606873;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — HARDWARE SPECIFICATIONS
+   ========================================= */
+
+.blue-origin-page .blue-hardware-feature {
+    background: rgba(127, 127, 127, 0.08);
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 12px;
+    padding: 28px;
+    margin: 25px 0;
+}
+
+.blue-origin-page .blue-hardware-feature h3 {
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.blue-origin-page .blue-hardware-feature p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.blue-origin-page .blue-hardware-part {
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    opacity: 0.75;
+    margin-bottom: 18px;
+}
+
+.blue-origin-page .blue-hardware-value {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.blue-origin-page .blue-hardware-value span {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.blue-origin-page .blue-hardware-feature
+.blue-contributions-grid {
+    margin-top: 24px;
+}
+
+.blue-origin-page .blue-contribution-card
+.blue-hardware-value {
+    padding: 15px 0;
+    border-top: 1px solid rgba(127, 127, 127, 0.25);
+    border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+}
+
+.blue-origin-page .blue-contribution-card p + p {
+    margin-top: 12px;
+}
+
+
+/* BLUE ORIGIN — RESPONSIVE HARDWARE */
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-hardware-feature {
+        padding: 20px;
+    }
+
+    .blue-origin-page .blue-hardware-feature h3 {
+        font-size: 21px;
+    }
+
+    .blue-origin-page .blue-hardware-value {
+        font-size: 32px;
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — VERIFICATION & VALIDATION
+   ========================================= */
+
+.blue-origin-page .blue-test-sequence {
+    position: relative;
+    margin: 30px 0;
+}
+
+.blue-origin-page .blue-test-sequence::before {
+    content: "";
+    position: absolute;
+    left: 23px;
+    top: 25px;
+    bottom: 25px;
+    width: 1px;
+    background: rgba(127, 127, 127, 0.45);
+}
+
+.blue-origin-page .blue-test-step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+
+.blue-origin-page .blue-test-step:last-child {
+    margin-bottom: 0;
+}
+
+.blue-origin-page .blue-test-number {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #a7b2be;
+    border: 1px solid #8193a7;
+    color: #263443;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.blue-origin-page .blue-test-step > div {
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.25);
+    border-radius: 10px;
+    padding: 22px;
+    transition: background 0.25s ease;
+}
+
+.blue-origin-page .blue-test-step > div:hover {
+    background: rgba(127, 127, 127, 0.17);
+}
+
+.blue-origin-page .blue-test-step h4 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.blue-origin-page .blue-test-step p {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin: 0;
+}
+
+
+/* =========================================
+   BLUE ORIGIN — VERIFICATION STATUS
+   ========================================= */
+
+.blue-origin-page .blue-verification-status {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.5;
+    padding: 6px 10px;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+.blue-origin-page .blue-status-analysis {
+    background: rgba(113, 136, 162, 0.22);
+    border: 1px solid rgba(113, 136, 162, 0.50);
+}
+
+.blue-origin-page .blue-status-pending {
+    background: rgba(190, 165, 100, 0.18);
+    border: 1px solid rgba(190, 165, 100, 0.50);
+}
+
+.blue-origin-page .blue-status-scope {
+    background: rgba(127, 127, 127, 0.12);
+    border: 1px solid rgba(127, 127, 127, 0.35);
+}
+
+
+/* BLUE ORIGIN — RESPONSIVE TEST SEQUENCE */
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-test-step {
+        grid-template-columns: 36px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .blue-origin-page .blue-test-number {
+        width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+
+    .blue-origin-page .blue-test-sequence::before {
+        left: 17px;
+    }
+
+    .blue-origin-page .blue-test-step > div {
+        padding: 18px;
+    }
+
+    .blue-origin-page .blue-test-step h4 {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — ENGINEERING RISK ASSESSMENT
+   ========================================= */
+
+.blue-origin-page .blue-risk-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.blue-origin-page .blue-risk-card {
+    background: rgba(127, 127, 127, 0.08);
+    border: 1px solid rgba(127, 127, 127, 0.30);
+    border-radius: 12px;
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease,
+                background 0.25s ease;
+}
+
+.blue-origin-page .blue-risk-card:hover {
+    transform: translateY(-3px);
+    background: rgba(127, 127, 127, 0.14);
+}
+
+.blue-origin-page .blue-risk-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.blue-origin-page .blue-risk-id {
+    font-family: monospace;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 6px 9px;
+    border: 1px solid rgba(127, 127, 127, 0.40);
+    border-radius: 5px;
+    background: rgba(127, 127, 127, 0.12);
+}
+
+.blue-origin-page .blue-risk-header
+.blue-contribution-category {
+    margin: 0;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.blue-origin-page .blue-risk-card h4 {
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.blue-origin-page .blue-risk-card > p {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin: 0 0 20px;
+}
+
+
+/* POTENTIAL IMPACT */
+
+.blue-origin-page .blue-risk-impact {
+    background: rgba(190, 165, 100, 0.13);
+    border-left: 3px solid #b29b69;
+    border-radius: 0 6px 6px 0;
+    padding: 16px;
+    margin-top: auto;
+    margin-bottom: 16px;
+}
+
+.blue-origin-page .blue-risk-impact > span,
+.blue-origin-page .blue-risk-mitigation > span {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    margin-bottom: 10px;
+}
+
+.blue-origin-page .blue-risk-impact p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* PROPOSED MITIGATION */
+
+.blue-origin-page .blue-risk-mitigation {
+    background: rgba(113, 136, 162, 0.13);
+    border-left: 3px solid #8193a7;
+    border-radius: 0 6px 6px 0;
+    padding: 16px;
+}
+
+.blue-origin-page .blue-risk-mitigation
+.blue-trade-list {
+    font-size: 12px;
+    line-height: 1.8;
+    padding-left: 15px;
+    margin: 0;
+}
+
+
+/* RESPONSIVE RISK ASSESSMENT */
+
+@media (max-width: 950px) {
+
+    .blue-origin-page .blue-risk-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-risk-card {
+        padding: 20px;
+    }
+
+    .blue-origin-page .blue-risk-card h4 {
+        font-size: 17px;
+    }
+
+    .blue-origin-page .blue-risk-impact,
+    .blue-origin-page .blue-risk-mitigation {
+        padding: 14px;
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — DESIGN REVIEW VIEWER
+   ========================================= */
+
+.blue-origin-page .blue-review-viewer {
+    border: 1px solid rgba(127, 127, 127, 0.35);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 30px 0;
+    background: rgba(127, 127, 127, 0.06);
+}
+
+
+/* PRESENTATION NAVIGATION */
+
+.blue-origin-page .blue-review-tabs {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+    padding: 14px;
+    background: rgba(127, 127, 127, 0.12);
+    border-bottom: 1px solid rgba(127, 127, 127, 0.30);
+}
+
+.blue-origin-page .blue-review-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 75px;
+    padding: 12px 6px;
+    font-family: inherit;
+    color: inherit;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.blue-origin-page .blue-review-tab span {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.blue-origin-page .blue-review-tab small {
+    font-size: 10px;
+    line-height: 1.5;
+    opacity: 0.75;
+}
+
+.blue-origin-page .blue-review-tab:hover {
+    background: rgba(127, 127, 127, 0.15);
+}
+
+.blue-origin-page .blue-review-tab.active {
+    background: #8193a7;
+    color: #ffffff;
+    border-color: #718398;
+}
+
+.blue-origin-page .blue-review-tab:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+
+/* REVIEW INFORMATION */
+
+.blue-origin-page .blue-review-information {
+    padding: 28px;
+}
+
+.blue-origin-page .blue-review-information h3 {
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.blue-origin-page .blue-review-information p
+:not(.blue-section-label) {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.blue-origin-page #blue-review-description {
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* PDF TOOLBAR */
+
+.blue-origin-page .blue-pdf-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #424a54;
+    color: #ffffff;
+    padding: 15px 20px;
+}
+
+.blue-origin-page .blue-pdf-toolbar span {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.blue-origin-page .blue-pdf-toolbar a {
+    color: #ffffff;
+    font-size: 11px;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.40);
+    border-radius: 5px;
+    padding: 8px 12px;
+    transition: background 0.25s ease;
+}
+
+.blue-origin-page .blue-pdf-toolbar a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+/* EMBEDDED PDF */
+
+.blue-origin-page .blue-pdf-container {
+    width: 100%;
+    background: #424a54;
+}
+
+.blue-origin-page .blue-pdf-container iframe {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 0;
+}
+
+.blue-origin-page .blue-pdf-note {
+    font-size: 11px;
+    line-height: 1.7;
+    opacity: 0.70;
+    text-align: center;
+    padding: 12px 20px;
+    margin: 0;
+}
+
+
+/* INDIVIDUAL CONTRIBUTION PANEL */
+
+.blue-origin-page .blue-review-contribution {
+    padding: 28px;
+    margin: 15px 20px 25px;
+    background: rgba(127, 127, 127, 0.12);
+    border-left: 3px solid #8193a7;
+    border-radius: 0 9px 9px 0;
+}
+
+.blue-origin-page .blue-review-contribution h3 {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.blue-origin-page .blue-review-contribution p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.blue-origin-page .blue-review-contribution ul {
+    font-size: 13px;
+    line-height: 1.9;
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+
+/* INDIVIDUAL SLIDE LINKS */
+
+.blue-origin-page .blue-review-slide-reference {
+    border-top: 1px solid rgba(127, 127, 127, 0.30);
+    padding-top: 20px;
+    margin-top: 22px;
+}
+
+.blue-origin-page .blue-slide-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.blue-origin-page .blue-slide-links a {
+    display: inline-block;
+    color: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    background: rgba(127, 127, 127, 0.10);
+    border: 1px solid rgba(127, 127, 127, 0.35);
+    border-radius: 6px;
+    padding: 9px 15px;
+    transition: background 0.25s ease;
+}
+
+.blue-origin-page .blue-slide-links a:hover {
+    background: rgba(113, 136, 162, 0.25);
+}
+
+
+/* RESPONSIVE PRESENTATION VIEWER */
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-review-tabs {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .blue-origin-page .blue-review-tab {
+        min-height: 65px;
+    }
+
+    .blue-origin-page .blue-review-tab span {
+        font-size: 15px;
+    }
+
+    .blue-origin-page .blue-review-information {
+        padding: 20px;
+    }
+
+    .blue-origin-page .blue-review-information h3 {
+        font-size: 21px;
+    }
+
+    .blue-origin-page .blue-pdf-container iframe {
+        height: 400px;
+    }
+
+    .blue-origin-page .blue-review-contribution {
+        padding: 20px;
+        margin: 12px;
+    }
+
+    .blue-origin-page .blue-review-contribution h3 {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =========================================
+   BLUE ORIGIN — PROJECT INFORMATION
+   ========================================= */
+
+.blue-origin-page .blue-project-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 16px;
+    padding: 8px 30px;
+    margin: 30px 0;
+}
+
+.blue-origin-page .blue-fact {
+    padding: 25px 20px;
+    min-width: 0;
+}
+
+.blue-origin-page .blue-fact:nth-child(odd) {
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.blue-origin-page .blue-fact:nth-child(-n+2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.blue-origin-page .blue-fact-label {
+    display: block;
+    color: #f5d598;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.blue-origin-page .blue-fact h3 {
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* TECHNICAL FOCUS TAGS */
+
+.blue-origin-page .blue-focus-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.blue-origin-page .blue-focus-tags span {
+    display: inline-block;
+    padding: 7px 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 6px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* COMPLETION STATUS */
+
+.blue-origin-page .blue-completion-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.blue-origin-page .blue-fact-description {
+    font-size: 12px;
+    opacity: 0.75;
+    margin: 8px 0 0;
+}
+
+
+/* RESPONSIVE PROJECT INFORMATION */
+
+@media (max-width: 700px) {
+
+    .blue-origin-page .blue-project-facts {
+        padding: 5px 12px;
+    }
+
+    .blue-origin-page .blue-fact {
+        padding: 20px 14px;
+    }
+
+    .blue-origin-page .blue-fact h3 {
+        font-size: 18px;
+    }
+
+    .blue-origin-page .blue-focus-tags span {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .blue-origin-page .blue-project-facts {
+        grid-template-columns: 1fr;
+    }
+
+
+    .blue-origin-page .blue-fact:not(:last-child) {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+}
+
+.blue-origin-page .blue-project-facts .blue-fact {
+    border: none;
+}
+
