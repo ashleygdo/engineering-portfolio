@@ -1970,9 +1970,9 @@ body.prism-page {
 
 .hero-content {
     display: grid;
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: 1.2fr 1fr;
     align-items: center;
-    gap: 65px;
+    gap: 45px;
 }
 
 .hero-text {
@@ -1981,14 +1981,14 @@ body.prism-page {
 
 .hero-photo {
     width: 100%;
-    max-width: 360px;
+    max-width: 520px;
     justify-self: end;
 }
 
 .hero-photo img {
     display: block;
     width: 100%;
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
     object-position: center;
     border-radius: 16px;
